@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base theme không có dấu . dư -->
+    <style name="Base.Theme.TimNhaTroApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your base theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <!-- Theme chính kế thừa từ Base -->
+    <style name="Theme.TimNhaTroApp" parent="Base.Theme.TimNhaTroApp">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryContainer</item>
+    </style>
+
+
+</resources>

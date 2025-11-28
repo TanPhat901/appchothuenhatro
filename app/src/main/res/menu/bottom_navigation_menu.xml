@@ -1,0 +1,19 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/bottom_btn1"
+        android:title="Trang chủ" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/bottom_btn2"
+        android:title="Cá nhân " />
+    <item
+        android:id="@+id/nav_roomSearch"
+        android:icon="@drawable/bottom_btn4"
+        android:title="Tìm kiếm" />
+    <item
+        android:id="@+id/nav_support"
+        android:icon="@drawable/bottom_btn3"
+        android:title="Hỗ trợ" />
+
+</menu>

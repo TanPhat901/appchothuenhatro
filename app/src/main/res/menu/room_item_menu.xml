@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_detail"
+        android:title="Xem chi tiết"
+        android:icon="@android:drawable/ic_menu_info_details"/>
+    <item
+        android:id="@+id/menu_edit"
+        android:title="Chỉnh sửa"
+        android:icon="@android:drawable/ic_menu_edit"/>
+    <item
+        android:id="@+id/menu_toggle_status"
+        android:title="Đổi trạng thái"
+        android:icon="@android:drawable/ic_menu_rotate"/>
+    <item
+        android:id="@+id/menu_delete"
+        android:title="Xoá"
+        android:icon="@android:drawable/ic_menu_delete"/>
+</menu>

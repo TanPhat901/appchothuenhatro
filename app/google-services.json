@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "204852464343",
+    "project_id": "timnhatroapp-52758",
+    "storage_bucket": "timnhatroapp-52758.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:204852464343:android:e414d043e852261bc03e92",
+        "android_client_info": {
+          "package_name": "com.example.timnhatroapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByRZjd3f_VhJR0dKdeJdNan6CIpRXXPfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

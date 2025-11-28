@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="background">#F5F5F5</color>
+    <color name="primary">#6200EE</color>
+    <color name="secondary">#03DAC6</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_primary">#212121</color>
+    <!-- Material 3 Dynamic Color System - Light Theme -->
+    <color name="m3_sys_color_dynamic_light_primary">#6750A4</color>
+    <color name="m3_sys_color_dynamic_light_on_primary">#FFFFFF</color>
+    <color name="m3_sys_color_dynamic_light_primary_container">#EADDFF</color>
+    <color name="m3_sys_color_dynamic_light_on_primary_container">#21005D</color>
+    <color name="filter_button_text">#666666</color> <!-- màu đỏ ví dụ -->
+
+    <!-- Extended palette -->
+    <color name="m3_sys_color_dynamic_light_secondary">#625B71</color>
+    <color name="m3_sys_color_dynamic_light_on_secondary">#FFFFFF</color>
+    <color name="m3_sys_color_dynamic_light_secondary_container">#E8DEF8</color>
+    <color name="m3_sys_color_dynamic_light_on_secondary_container">#1D192B</color>
+
+    <color name="m3_sys_color_dynamic_light_tertiary">#7D5260</color>
+    <color name="m3_sys_color_dynamic_light_on_tertiary">#FFFFFF</color>
+    <color name="m3_sys_color_dynamic_light_tertiary_container">#FFD8E4</color>
+    <color name="m3_sys_color_dynamic_light_on_tertiary_container">#31111D</color>
+
+    <color name="m3_sys_color_dynamic_light_error">#B3261E</color>
+    <color name="m3_sys_color_dynamic_light_on_error">#FFFFFF</color>
+    <color name="m3_sys_color_dynamic_light_error_container">#F9DEDC</color>
+    <color name="m3_sys_color_dynamic_light_on_error_container">#410E0B</color>
+
+    <color name="m3_sys_color_dynamic_light_background">#FFFBFE</color>
+    <color name="m3_sys_color_dynamic_light_on_background">#1C1B1F</color>
+    <color name="m3_sys_color_dynamic_light_surface">#FFFBFE</color>
+    <color name="m3_sys_color_dynamic_light_on_surface">#1C1B1F</color>
+
+    <color name="m3_sys_color_dynamic_light_outline">#79747E</color>
+    <color name="m3_sys_color_dynamic_light_surface_variant">#E7E0EC</color>
+    <color name="m3_sys_color_dynamic_light_on_surface_variant">#49454F</color>
+
+    <!-- Màu nền chính -->
+    <color name="light_gray_background">#FAFAFA</color>
+
+    <!-- Màu chủ đạo -->
+    <color name="primary_blue">#0672C8</color>
+    <color name="primary_dark_blue">#0055A3</color>
+
+    <!-- Màu văn bản -->
+    <color name="dark_text">#333333</color>
+    <color name="medium_text">#666666</color>
+    <color name="light_text">#999999</color>
+
+    <color name="white_80">#CCFFFFFF</color> <!-- 80% opacity -->
+
+    <!-- Màu phụ -->
+    <color name="gray_hint">#7A7A7A</color>
+    <color name="divider_color">#EEEEEE</color>
+    <color name="filter_icon">#E219466A</color>
+    <color name="card_shadow">#1A000000</color>
+
+    <!-- Màu trạng thái -->
+    <color name="color_primary">#1976D2</color>
+    <color name="color_primary_dark">#1565C0</color>
+    <color name="color_accent">#FF5722</color>
+
+    <!-- Màu nền và text -->
+    <color name="background_color">#F5F7FA</color>
+<!--    <color name="text_primary">#212121</color>-->
+<!--    <color name="text_secondary">#757575</color>-->
+<!--    <color name="divider_color">#EEEEEE</color>-->
+
+    <!-- Màu dành cho giá và trạng thái -->
+    <color name="price_color">#FF5722</color>
+    <color name="icon_tint">#1976D2</color>
+    <color name="button_color">#1976D2</color>
+    <color name="available_status">#4CAF50</color>
+    <color name="booked_status">#F44336</color>
+
+    <color name="gray_100">#F5F5F5</color> <!-- Màu xám nhạt -->
+    <color name="teal_600">#008577</color> <!-- Màu teal đậm -->
+    <color name="red_500">#F44336</color> <!-- Màu đỏ -->
+    <color name="gray_300">#E0E0E0</color> <!-- Màu xám nhạt -->
+    <color name="gray_200">#EEEEEE</color> <!-- Màu xám rất nhạt -->
+    <color name="gray_400">#BDBDBD</color>
+    <color name="gray_600">#757575</color>
+
+    <color name="orange">#FF9800</color>
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>
+    <color name="colorPrimary">#1976D2</color>
+    <color name="colorAvailable">#4CAF50</color>
+    <color name="colorRented">#FF5722</color>
+    <color name="colorRevenue">#673AB7</color>
+    <color name="colorPrice">#009688</color>
+    <color name="colorArea">#03A9F4</color>
+    <color name="colorAmenities">#FFC107</color>
+
+</resources>

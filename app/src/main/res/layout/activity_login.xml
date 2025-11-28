@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context=".activity.LoginActivity">
+
+    <!-- Nội dung chính -->
+    <ScrollView
+        android:id="@+id/scrollView3"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="250dp"
+            android:gravity="center_horizontal">
+
+            <ImageView
+                android:id="@+id/imageViewTopLogo"
+                android:layout_width="wrap_content"
+                android:layout_height="278dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="24dp"
+                android:adjustViewBounds="true"
+                android:contentDescription="App logo"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/top_logo_login" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/emailInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="32dp"
+                app:endIconMode="clear_text"
+                app:hintEnabled="false"
+                app:boxBackgroundMode="none">
+
+                <EditText
+                    android:id="@+id/edtEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:background="@drawable/edittext_grey_background"
+                    android:hint="Email"
+                    android:inputType="textEmailAddress"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textAlignment="center"
+                    android:textColor="#4d4d4d"
+                    android:textColorHint="#9E9E9E"
+                    android:textSize="18sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:elevation="2dp"
+                    android:importantForAutofill="yes"
+                    android:autofillHints="emailAddress" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/passwordInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="32dp"
+                app:passwordToggleEnabled="true"
+                app:hintEnabled="false"
+                app:boxBackgroundMode="none">
+
+                <EditText
+                    android:id="@+id/edtPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:background="@drawable/edittext_grey_background"
+                    android:hint="Mật khẩu"
+                    android:inputType="textPassword"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textAlignment="center"
+                    android:textColor="#4d4d4d"
+                    android:textColorHint="#9E9E9E"
+                    android:textSize="18sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:elevation="2dp"
+                    android:importantForAutofill="yes"
+                    android:autofillHints="password" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button
+                android:id="@+id/buttonLogin"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="32dp"
+                android:background="@drawable/blue_background_btn"
+                android:text="Đăng nhập"
+                android:textAllCaps="true"
+                android:textColor="#ffffff"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"
+                android:elevation="4dp"
+                android:stateListAnimator="@null"
+                android:foreground="?attr/selectableItemBackground" />
+
+            <TextView
+                android:id="@+id/textForgotPassword"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Quên mật khẩu?"
+                android:textAlignment="center"
+                android:textColor="#3F51B5"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-medium"
+                android:padding="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground"
+                android:onClick="onForgotPasswordClick" />
+
+            <TextView
+                android:id="@+id/textSignUp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Bạn chưa có tài khoản? Đăng ký"
+                android:textAlignment="center"
+                android:textColor="#3F51B5"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-medium"
+                android:padding="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground"
+                android:onClick="onSignUpClick" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Hình nền phía dưới -->
+</androidx.constraintlayout.widget.ConstraintLayout>

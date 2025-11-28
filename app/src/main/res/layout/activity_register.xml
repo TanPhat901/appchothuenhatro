@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context=".activitu_login">
+
+    <!-- Nội dung chính -->
+    <ScrollView
+        android:id="@+id/scrollView3"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="250dp">
+
+            <ImageView
+                android:id="@+id/imageViewTopLogo"
+                android:layout_width="wrap_content"
+                android:layout_height="213dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="24dp"
+                android:adjustViewBounds="true"
+                android:contentDescription="App logo"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/top_logo_login" />
+
+            <EditText
+                android:id="@+id/edtPersonName"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="32dp"
+                android:background="@drawable/edittext_grey_background"
+                android:hint="Tên người dùng"
+                android:inputType="textPersonName"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textAlignment="center"
+                android:textColor="#4d4d4d"
+                android:textColorHint="#9E9E9E"
+                android:textSize="18sp"
+                android:fontFamily="sans-serif-medium"
+                android:elevation="2dp"
+                android:importantForAutofill="yes"
+                android:autofillHints="username" />
+
+            <EditText
+                android:id="@+id/edtPhoneNumber"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="32dp"
+                android:background="@drawable/edittext_grey_background"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textAlignment="center"
+                android:textColor="#4d4d4d"
+                android:textColorHint="#9E9E9E"
+                android:textSize="18sp"
+                android:fontFamily="sans-serif-medium"
+                android:elevation="2dp"
+                android:importantForAutofill="yes"
+                android:autofillHints="emailAddress" />
+
+            <EditText
+                android:id="@+id/edtPassword"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="32dp"
+                android:background="@drawable/edittext_grey_background"
+                android:hint="Mật khẩu"
+                android:inputType="textPassword"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textAlignment="center"
+                android:textColor="#4d4d4d"
+                android:textColorHint="#9E9E9E"
+                android:textSize="18sp"
+                android:fontFamily="sans-serif-medium"
+                android:elevation="2dp"
+                android:importantForAutofill="yes"
+                android:autofillHints="password" />
+
+            <EditText
+                android:id="@+id/edtPassword2"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="32dp"
+                android:background="@drawable/edittext_grey_background"
+                android:hint="Xác nhận lại mật khẩu"
+                android:inputType="textPassword"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textAlignment="center"
+                android:textColor="#4d4d4d"
+                android:textColorHint="#9E9E9E"
+                android:textSize="18sp"
+                android:fontFamily="sans-serif-medium"
+                android:elevation="2dp"
+                android:importantForAutofill="yes"
+                android:autofillHints="password" />
+
+            <TextView
+                android:id="@+id/tvAccountType"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="20dp"
+                android:text="Loại tài khoản"
+                android:textColor="#4d4d4d"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-medium" />
+
+            <RadioGroup
+                android:id="@+id/radioAccountType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="24dp"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/radioNguoiThue"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:checked="true"
+                    android:text="Người thuê"
+                    android:textColor="#4d4d4d"
+                    android:buttonTint="#3F51B5"
+                    android:paddingStart="4dp" />
+
+                <RadioButton
+                    android:id="@+id/radioChuTro"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Chủ trọ"
+                    android:textColor="#4d4d4d"
+                    android:buttonTint="#3F51B5"
+                    android:paddingStart="4dp" />
+            </RadioGroup>
+
+            <Button
+                android:id="@+id/buttonRegister"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="24dp"
+                android:background="@drawable/blue_background_btn"
+                android:text="Đăng ký"
+                android:textAllCaps="true"
+                android:textColor="#ffffff"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"
+                android:elevation="4dp"
+                android:stateListAnimator="@null" />
+
+            <TextView
+                android:id="@+id/textLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:text="Đã có tài khoản? Đăng nhập"
+                android:textAlignment="center"
+                android:textColor="#3F51B5"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-medium"
+                android:padding="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground"
+                android:onClick="onLoginClick" />
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

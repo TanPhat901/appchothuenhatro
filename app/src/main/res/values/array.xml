@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <!-- Tỉnh/Thành -->
+    <string-array name="spinner_province_items">
+        <item>Hà Nội</item>
+        <item>TP. Hồ Chí Minh</item>
+        <item>Đà Nẵng</item>
+        <item>Hải Phòng</item>
+        <item>Cần Thơ</item>
+    </string-array>
+
+    <!-- Quận/Huyện (placeholder, sẽ được cập nhật động dựa trên tỉnh/thành đã chọn) -->
+    <string-array name="spinner_district_items">
+        <item>Chọn quận/huyện</item>
+    </string-array>
+
+    <!-- Giá phòng -->
+    <string-array name="spinner_price_items">
+        <item>Tất cả</item>
+        <item>Dưới 1 triệu</item>
+        <item>1-3 triệu</item>
+        <item>3-5 triệu</item>
+        <item>Trên 5 triệu</item>
+    </string-array>
+
+    <!-- Loại phòng -->
+    <string-array name="spinner_room_type_items">
+        <item>Tất cả</item>
+        <item>Phòng trọ</item>
+        <item>Nguyên căn</item>
+
+    </string-array>
+    <string-array name="hanoi_districts">
+        <item>Chọn quận/huyện</item>
+        <item>Ba Đình</item>
+        <item>Hoàn Kiếm</item>
+        <item>Cầu Giấy</item>
+        <item>Đống Đa</item>
+        <item>Hai Bà Trưng</item>
+        <!-- Thêm các quận khác của HN -->
+    </string-array>
+
+    <!-- Thêm mảng quận huyện TP.HCM -->
+    <string-array name="hcm_districts">
+        <item>Chọn quận/huyện</item>
+        <item>Quận 1</item>
+        <item>Quận 3</item>
+        <item>Quận 4</item>
+        <item>Quận 5</item>
+        <item>Quận 6</item>
+        <item>Quận 7</item>
+        <item>Quận 8</item>
+        <item>Quận 10</item>
+        <item>Quận 11</item>
+        <item>Quận 12</item>
+        <item>Quận Bình Thạnh</item>
+        <item>Quận Gò Vấp</item>
+        <item>Quận Phú Nhuận</item>
+        <item>Quận Tân Bình</item>
+        <item>Quận Tân Phú</item>
+        <item>Thủ Đức</item>
+        <item>Bình Chánh</item>
+        <item>Cần Giờ</item>
+        <item>Củ Chi</item>
+        <item>Hóc Môn</item>
+        <item>Nhà Bè</item>
+    </string-array>
+
+    <!-- Sắp xếp -->
+    <string-array name="spinner_sort_items">
+        <item>Mới nhất</item>
+        <item>Giá thấp đến cao</item>
+        <item>Giá cao đến thấp</item>
+        <item>Diện tích lớn nhất</item>
+    </string-array>
+</resources>

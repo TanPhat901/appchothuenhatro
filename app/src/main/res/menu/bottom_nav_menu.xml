@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home_tenant"
+        android:icon="@drawable/bottom_btn1"
+        android:title="Trang chủ" />
+    <item
+        android:id="@+id/nav_contract_tenant"
+        android:icon="@drawable/contract"
+        android:title="Hợp đồng" />
+
+    <item
+        android:id="@+id/nav_profile_tenant"
+        android:icon="@drawable/bottom_btn2"
+        android:title="Cá nhân" />
+    <item
+        android:id="@+id/nav_roomSearch_tenant"
+        android:icon="@drawable/bottom_btn4"
+        android:title="Tìm kiếm" />
+    
+
+</menu>

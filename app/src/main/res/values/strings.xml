@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Tìm Nhà Trọ App</string>
+    <string name="welcome">Welcome</string>
+    <string name="ui_lover_description">to UI Lover Channel\nBest Channel UI Design</string>
+    <string name="download_message">Download the designs\navailable on the UI Lover channel\nfor free</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="nearby_rooms_description">Danh sách phòng trọ gần bạn</string>
+    <string name="title_activity_add_room">activity_add_room</string>
+
+
+</resources>

@@ -1,0 +1,11 @@
+<!-- res/drawable/bottom_nav_colors.xml -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Màu khi item ĐƯỢC CHỌN (active) -->
+    <item android:color="#FFFFFF" android:state_checked="true"/>
+
+    <!-- Màu khi item KHÔNG CHỌN (inactive) -->
+    <item android:color="#80FFFFFF"/> <!-- 50% opacity -->
+
+    <!-- Màu mặc định (nếu cần) -->
+    <item android:color="#B3FFFFFF"/> <!-- 70% opacity -->
+</selector>
